@@ -4611,7 +4611,6 @@
     "notes": ""
   },
   {
-    "id": "1789757853294",
     "customerName": "السيد انور غزال المحترم",
     "phone": "0993814701",
     "residence": "حلب-السريان القديمه",
@@ -4620,7 +4619,7 @@
     "bookNumber": "4",
     "exchangeRate": 156,
     "type": "بيع",
-    "paymentStatus": "غير مقبوض",
+    "paymentStatus": "مقبوض",
     "returnForCheckId": "",
     "returnForCheckNumber": "",
     "totalAmountUsd": 50,
@@ -4634,7 +4633,8 @@
         "priceSyp": 0
       }
     ],
-    "notes": "عرض عيد اليوم الوطني السوري"
+    "notes": "عرض عيد اليوم الوطني السوري",
+    "id": "1789757853294"
   },
   {
     "id": "1789757853295",
@@ -4663,7 +4663,6 @@
     "notes": ""
   },
   {
-    "id": "1789757853296",
     "customerName": "السيد براهيم غزال المحترم",
     "phone": "0944750600",
     "residence": "حلب",
@@ -4672,7 +4671,7 @@
     "bookNumber": "4",
     "exchangeRate": 156,
     "type": "بيع",
-    "paymentStatus": "غير مقبوض",
+    "paymentStatus": "مقبوض",
     "returnForCheckId": "",
     "returnForCheckNumber": "",
     "totalAmountUsd": 50,
@@ -4686,7 +4685,8 @@
         "priceSyp": 0
       }
     ],
-    "notes": ""
+    "notes": "عرض عيد اليوم الوطني السوري",
+    "id": "1789757853296"
   },
   {
     "id": "1789757853297",
@@ -4715,7 +4715,6 @@
     "notes": ""
   },
   {
-    "id": "1789757853298",
     "customerName": "السيد محمد نحاس المحترم",
     "phone": "0962637157",
     "residence": "حلب-التلل",
@@ -4724,7 +4723,7 @@
     "bookNumber": "2",
     "exchangeRate": 156,
     "type": "شراء",
-    "paymentStatus": "غير مدفوع",
+    "paymentStatus": "مدفوع",
     "returnForCheckId": "",
     "returnForCheckNumber": "",
     "totalAmountUsd": 8.5,
@@ -4738,7 +4737,8 @@
         "priceSyp": 0
       }
     ],
-    "notes": ""
+    "notes": "",
+    "id": "1789757853298"
   },
   {
     "id": "1789757853299",
@@ -4793,7 +4793,6 @@
     "id": "1789757853300"
   },
   {
-    "id": "1789757853301",
     "customerName": "السيد محمد قطان المحترم",
     "phone": "0933501600",
     "residence": "حلب -الفيض",
@@ -4802,7 +4801,7 @@
     "bookNumber": "2",
     "exchangeRate": 156,
     "type": "شراء",
-    "paymentStatus": "غير مدفوع",
+    "paymentStatus": "مدفوع",
     "returnForCheckId": "",
     "returnForCheckNumber": "",
     "totalAmountUsd": 67.5,
@@ -4812,6 +4811,85 @@
         "productType": "اكياس قمامه غنى",
         "specifications": "اسود",
         "quantity": 75,
+        "priceUsd": 0.9,
+        "priceSyp": 0
+      }
+    ],
+    "notes": "",
+    "id": "1789757853301"
+  },
+  {
+    "id": "1789757853302",
+    "customerName": "السيد ماجد لاوند المحترم",
+    "phone": "0947235485",
+    "residence": "حلب-السريان القديمه",
+    "date": "2026-12-09",
+    "checkNumber": "003889",
+    "bookNumber": "4",
+    "exchangeRate": 156,
+    "type": "بيع",
+    "paymentStatus": "غير مقبوض",
+    "returnForCheckId": "",
+    "returnForCheckNumber": "",
+    "totalAmountUsd": 50,
+    "totalAmountSyp": 0,
+    "items": [
+      {
+        "productType": "اكياس قمامه غنى",
+        "specifications": "اسود",
+        "quantity": 50,
+        "priceUsd": 1,
+        "priceSyp": 0
+      }
+    ],
+    "notes": "عرض عيد اليوم الوطني"
+  },
+  {
+    "id": "1789757853303",
+    "customerName": "السيد ابو امين المحترم",
+    "phone": "0988539389",
+    "residence": "حلب-السريان القديمه",
+    "date": "2026-12-09",
+    "checkNumber": "003888",
+    "bookNumber": "4",
+    "exchangeRate": 155,
+    "type": "بيع",
+    "paymentStatus": "مقبوض",
+    "returnForCheckId": "",
+    "returnForCheckNumber": "",
+    "totalAmountUsd": 50,
+    "totalAmountSyp": 0,
+    "items": [
+      {
+        "productType": "اكياس قمامه غنى",
+        "specifications": "اسود",
+        "quantity": 50,
+        "priceUsd": 1,
+        "priceSyp": 0
+      }
+    ],
+    "notes": "عرض عيد اليوم الوطني السوري"
+  },
+  {
+    "id": "1789757853304",
+    "customerName": "السيد حسام ناصر المحترم",
+    "phone": "0992197459",
+    "residence": "حلب-المدينه-ساحة الفستق",
+    "date": "2026-12-09",
+    "checkNumber": "000860",
+    "bookNumber": "2",
+    "exchangeRate": 155,
+    "type": "شراء",
+    "paymentStatus": "مدفوع",
+    "returnForCheckId": "",
+    "returnForCheckNumber": "",
+    "totalAmountUsd": 90,
+    "totalAmountSyp": 0,
+    "items": [
+      {
+        "productType": "اكياس قمامه غنى",
+        "specifications": "اسود",
+        "quantity": 100,
         "priceUsd": 0.9,
         "priceSyp": 0
       }
@@ -5580,7 +5658,7 @@
     "customerName": "السيد انور غزال المحترم",
     "date": "2026-12-09",
     "transactionType": "بيع",
-    "paymentStatus": "غير مقبوض",
+    "paymentStatus": "مقبوض",
     "notes": "مرتبطة بالكشف رقم #003886",
     "linkedCheckId": "1789757853294"
   },
@@ -5598,7 +5676,7 @@
     "customerName": "السيد براهيم غزال المحترم",
     "date": "2026-12-09",
     "transactionType": "بيع",
-    "paymentStatus": "غير مقبوض",
+    "paymentStatus": "مقبوض",
     "notes": "مرتبطة بالكشف رقم #003887",
     "linkedCheckId": "1789757853296"
   },
@@ -5616,7 +5694,7 @@
     "customerName": "السيد محمد نحاس المحترم",
     "date": "2026-12-05",
     "transactionType": "شراء",
-    "paymentStatus": "غير مدفوع",
+    "paymentStatus": "مدفوع",
     "notes": "مرتبطة بالكشف رقم #000857",
     "linkedCheckId": "1789757853298"
   },
@@ -5634,7 +5712,7 @@
     "customerName": "السيد حسام ناصر المحترم",
     "date": "2026-12-09",
     "transactionType": "شراء",
-    "paymentStatus": "غير مدفوع",
+    "paymentStatus": "مدفوع",
     "notes": "مرتبطة بالكشف رقم #000859"
   },
   {
@@ -5642,7 +5720,7 @@
     "customerName": "السيد محمد قطان المحترم",
     "date": "2026-12-09",
     "transactionType": "شراء",
-    "paymentStatus": "غير مدفوع",
+    "paymentStatus": "مدفوع",
     "notes": "مرتبطة بالكشف رقم #000858",
     "linkedCheckId": "1789757853301"
   },
@@ -5654,6 +5732,33 @@
     "paymentStatus": "مدفوع",
     "notes": "مرتبطة بالكشف رقم #003882",
     "linkedCheckId": "1789757853292"
+  },
+  {
+    "id": "check-1789757853302",
+    "customerName": "السيد ماجد لاوند المحترم",
+    "date": "2026-12-09",
+    "transactionType": "بيع",
+    "paymentStatus": "غير مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003889",
+    "linkedCheckId": "1789757853302"
+  },
+  {
+    "id": "check-1789757853303",
+    "customerName": "السيد ابو امين المحترم",
+    "date": "2026-12-09",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003888",
+    "linkedCheckId": "1789757853303"
+  },
+  {
+    "id": "check-1789757853304",
+    "customerName": "السيد حسام ناصر المحترم",
+    "date": "2026-12-09",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000860",
+    "linkedCheckId": "1789757853304"
   }
 ],
 "debts":[],
