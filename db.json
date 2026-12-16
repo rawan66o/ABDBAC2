@@ -13,7 +13,7 @@
     "size": "25-30-35-40-45-55-65-75-85-95",
     "color": "أبيض - أسود",
     "price_usd": 1.9,
-    "price_syp": 156,
+    "price_syp": 161,
     "quantity": "25-20",
     "id": "1"
   },
@@ -5790,9 +5790,8 @@
     "customerName": "السيد ماجد لاوند المحترم",
     "date": "2026-12-09",
     "transactionType": "بيع",
-    "paymentStatus": "غير مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003889",
-    "linkedCheckId": "1789757853302"
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003889"
   },
   {
     "id": "check-1789757853303",
@@ -5811,6 +5810,24 @@
     "paymentStatus": "مدفوع",
     "notes": "مرتبطة بالكشف رقم #000860",
     "linkedCheckId": "1789757853304"
+  },
+  {
+    "id": "check-1789757853305",
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-12-13",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003890",
+    "linkedCheckId": "1789757853305"
+  },
+  {
+    "id": "check-1789757853306",
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-12-13",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000861",
+    "linkedCheckId": "1789757853306"
   }
 ],
 "debts":[],
