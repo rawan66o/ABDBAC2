@@ -4819,7 +4819,6 @@
     "id": "1789757853301"
   },
   {
-    "id": "1789757853302",
     "customerName": "السيد ماجد لاوند المحترم",
     "phone": "0947235485",
     "residence": "حلب-السريان القديمه",
@@ -4828,7 +4827,7 @@
     "bookNumber": "4",
     "exchangeRate": 156,
     "type": "بيع",
-    "paymentStatus": "غير مقبوض",
+    "paymentStatus": "مقبوض",
     "returnForCheckId": "",
     "returnForCheckNumber": "",
     "totalAmountUsd": 50,
@@ -4842,7 +4841,8 @@
         "priceSyp": 0
       }
     ],
-    "notes": "عرض عيد اليوم الوطني"
+    "notes": "عرض عيد اليوم الوطني",
+    "id": "1789757853302"
   },
   {
     "id": "1789757853303",
@@ -4891,6 +4891,58 @@
         "specifications": "اسود",
         "quantity": 100,
         "priceUsd": 0.9,
+        "priceSyp": 0
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "1789757853305",
+    "customerName": "السيد عمرو عساف المحترم",
+    "phone": "0950018677",
+    "residence": "حلب- باب الفرج",
+    "date": "2026-12-13",
+    "checkNumber": "003890",
+    "bookNumber": "4",
+    "exchangeRate": 155,
+    "type": "بيع",
+    "paymentStatus": "مقبوض",
+    "returnForCheckId": "",
+    "returnForCheckNumber": "",
+    "totalAmountUsd": 95,
+    "totalAmountSyp": 0,
+    "items": [
+      {
+        "productType": "اكياس مخابز",
+        "specifications": "شفاف",
+        "quantity": 50,
+        "priceUsd": 1.9,
+        "priceSyp": 0
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "1789757853306",
+    "customerName": "السيد محمد نحاس المحترم",
+    "phone": "0962637157",
+    "residence": "حلب-التلل",
+    "date": "2026-12-13",
+    "checkNumber": "000861",
+    "bookNumber": "2",
+    "exchangeRate": 155,
+    "type": "شراء",
+    "paymentStatus": "مدفوع",
+    "returnForCheckId": "",
+    "returnForCheckNumber": "",
+    "totalAmountUsd": 85,
+    "totalAmountSyp": 0,
+    "items": [
+      {
+        "productType": "اكياس مخابز",
+        "specifications": "شفاف",
+        "quantity": 50,
+        "priceUsd": 1.7,
         "priceSyp": 0
       }
     ],
