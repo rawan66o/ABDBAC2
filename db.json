@@ -13,7 +13,7 @@
     "size": "25-30-35-40-45-55-65-75-85-95",
     "color": "أبيض - أسود",
     "price_usd": 1.9,
-    "price_syp": 150,
+    "price_syp": 157,
     "quantity": "25-20",
     "id": "1"
   },
@@ -4947,6 +4947,58 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "id": "1789757853307",
+    "customerName": "السيد جورج كيفو المحترم",
+    "phone": "0933131496",
+    "residence": "حلب-السريان القديمه",
+    "date": "2026-12-19",
+    "checkNumber": "003891",
+    "bookNumber": "4",
+    "exchangeRate": 151,
+    "type": "بيع",
+    "paymentStatus": "مقبوض",
+    "returnForCheckId": "",
+    "returnForCheckNumber": "",
+    "totalAmountUsd": 0,
+    "totalAmountSyp": 6984,
+    "items": [
+      {
+        "productType": "اكياس خساره",
+        "specifications": "مشكل",
+        "quantity": 25,
+        "priceUsd": 0,
+        "priceSyp": 279.35
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "1789757853308",
+    "customerName": "السيد محمد نحاس المحترم",
+    "phone": "0962637157",
+    "residence": "حلب-التلل",
+    "date": "2026-12-19",
+    "checkNumber": "000862",
+    "bookNumber": "2",
+    "exchangeRate": 150,
+    "type": "شراء",
+    "paymentStatus": "مدفوع",
+    "returnForCheckId": "",
+    "returnForCheckNumber": "",
+    "totalAmountUsd": 30,
+    "totalAmountSyp": 0,
+    "items": [
+      {
+        "productType": "اكياس خساره",
+        "specifications": "مشكل",
+        "quantity": 20,
+        "priceUsd": 1.5,
+        "priceSyp": 0
+      }
+    ],
+    "notes": ""
   }
 ],
 "daily":[
@@ -5828,6 +5880,24 @@
     "paymentStatus": "مدفوع",
     "notes": "مرتبطة بالكشف رقم #000861",
     "linkedCheckId": "1789757853306"
+  },
+  {
+    "id": "check-1789757853307",
+    "customerName": "السيد جورج كيفو المحترم",
+    "date": "2026-12-19",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003891",
+    "linkedCheckId": "1789757853307"
+  },
+  {
+    "id": "check-1789757853308",
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-12-19",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000862",
+    "linkedCheckId": "1789757853308"
   }
 ],
 "debts":[],
