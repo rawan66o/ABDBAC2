@@ -5950,6 +5950,24 @@
     "paymentStatus": "مدفوع",
     "notes": "مرتبطة بالكشف رقم #000862",
     "linkedCheckId": "1789757853308"
+  },
+  {
+    "id": "check-1789757853309",
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-12-21",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003892",
+    "linkedCheckId": "1789757853309"
+  },
+  {
+    "id": "check-1789757853310",
+    "customerName": "السيد بكري حياني المحترم",
+    "date": "2026-12-21",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000863",
+    "linkedCheckId": "1789757853310"
   }
 ],
 "debts":[],
