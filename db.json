@@ -4999,6 +4999,58 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "id": "1789757853309",
+    "customerName": "السيد انور غزال المحترم",
+    "phone": "0993814701",
+    "residence": "حلب-السريان القديمه",
+    "date": "2026-12-21",
+    "checkNumber": "003892",
+    "bookNumber": "4",
+    "exchangeRate": 150,
+    "type": "بيع",
+    "paymentStatus": "مقبوض",
+    "returnForCheckId": "",
+    "returnForCheckNumber": "",
+    "totalAmountUsd": 29,
+    "totalAmountSyp": 0,
+    "items": [
+      {
+        "productType": "شليمون ملون",
+        "specifications": "كوكتيل",
+        "quantity": 10,
+        "priceUsd": 2.9,
+        "priceSyp": 0
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "1789757853310",
+    "customerName": "السيد بكري حياني المحترم",
+    "phone": "",
+    "residence": "حلب- شارع السجن",
+    "date": "2026-12-21",
+    "checkNumber": "000863",
+    "bookNumber": "2",
+    "exchangeRate": 150,
+    "type": "شراء",
+    "paymentStatus": "مدفوع",
+    "returnForCheckId": "",
+    "returnForCheckNumber": "",
+    "totalAmountUsd": 0,
+    "totalAmountSyp": 3200,
+    "items": [
+      {
+        "productType": "شليمون ملون",
+        "specifications": "كوكتيل",
+        "quantity": 10,
+        "priceUsd": 0,
+        "priceSyp": 320
+      }
+    ],
+    "notes": ""
   }
 ],
 "daily":[
