@@ -6,7 +6,7 @@
       "password": "Abdo123456@gmail"
     }
   ],
- "products": [
+ "products":[
   {
     "name": "أكياس شيال",
     "type": "النوع الأول",
@@ -412,8 +412,8 @@
     "type": "بلاستيك",
     "size": "150م",
     "color": "شفاف",
-    "price_usd": 0.7,
-    "price_syp": 139,
+    "price_usd": 0.65,
+    "price_syp": 145,
     "quantity": "30",
     "id": "srfufOt"
   },
@@ -422,8 +422,8 @@
     "type": "بلاستيك",
     "size": "200م",
     "color": "شفاف",
-    "price_usd": 1,
-    "price_syp": 139,
+    "price_usd": 0.95,
+    "price_syp": 145,
     "quantity": "30",
     "id": "ciTGeRe"
   },
@@ -432,9 +432,9 @@
     "type": "بلاستيك",
     "size": "12اونص",
     "color": "شفاف",
-    "price_usd": 2.5,
-    "price_syp": 137,
-    "quantity": 50,
+    "price_usd": 2.45,
+    "price_syp": 145,
+    "quantity": "50",
     "id": "dUP-Zvg"
   },
   {
@@ -442,9 +442,9 @@
     "type": "بلاستيك",
     "size": "16اونص",
     "color": "شفاف",
-    "price_usd": 2.9,
-    "price_syp": 137,
-    "quantity": 50,
+    "price_usd": 2.85,
+    "price_syp": 145,
+    "quantity": "50",
     "id": "ZsTOGbz"
   },
   {
@@ -452,9 +452,9 @@
     "type": "بلاستيك",
     "size": "22اونص",
     "color": "شفاف",
-    "price_usd": 3.3,
-    "price_syp": 137,
-    "quantity": 50,
+    "price_usd": 3.27,
+    "price_syp": 145,
+    "quantity": "50",
     "id": "HUcpcMv"
   },
   {
@@ -462,9 +462,9 @@
     "type": "بلاستيك",
     "size": "1",
     "color": "اسود",
-    "price_usd": 0.9,
-    "price_syp": 137,
-    "quantity": 30,
+    "price_usd": 0.85,
+    "price_syp": 145,
+    "quantity": "30",
     "id": "gdVQoo_"
   },
   {
@@ -472,9 +472,9 @@
     "type": "بلاستيك",
     "size": "1",
     "color": "ابيض",
-    "price_usd": 1.5,
-    "price_syp": 137,
-    "quantity": 1,
+    "price_usd": 1.45,
+    "price_syp": 145,
+    "quantity": "1",
     "id": "-84K_TR"
   },
   {
