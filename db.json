@@ -5105,7 +5105,6 @@
     "notes": ""
   },
   {
-    "id": "1789757853313",
     "customerName": "السيد عمرو عساف المحترم",
     "phone": "0950018677",
     "residence": "حلب- باب الفرج",
@@ -5114,7 +5113,7 @@
     "bookNumber": "4",
     "exchangeRate": 142,
     "type": "بيع",
-    "paymentStatus": "غير مقبوض",
+    "paymentStatus": "مقبوض",
     "returnForCheckId": "",
     "returnForCheckNumber": "",
     "totalAmountUsd": 0,
@@ -5128,10 +5127,10 @@
         "priceSyp": 220
       }
     ],
-    "notes": ""
+    "notes": "",
+    "id": "1789757853313"
   },
   {
-    "id": "1789757853314",
     "customerName": "السيد محمد نحاس المحترم",
     "phone": "0962637157",
     "residence": "حلب-التلل",
@@ -5140,7 +5139,7 @@
     "bookNumber": "2",
     "exchangeRate": 142,
     "type": "شراء",
-    "paymentStatus": "غير مدفوع",
+    "paymentStatus": "مدفوع",
     "returnForCheckId": "",
     "returnForCheckNumber": "",
     "totalAmountUsd": 0,
@@ -5154,10 +5153,10 @@
         "priceSyp": 175
       }
     ],
-    "notes": ""
+    "notes": "",
+    "id": "1789757853314"
   },
   {
-    "id": "1789757853315",
     "customerName": "السيد حسام ناصر المحترم",
     "phone": "0992197459",
     "residence": "حلب-المدينه-ساحة الفستق",
@@ -5166,7 +5165,7 @@
     "bookNumber": "2",
     "exchangeRate": 142,
     "type": "شراء",
-    "paymentStatus": "غير مدفوع",
+    "paymentStatus": "مدفوع",
     "returnForCheckId": "",
     "returnForCheckNumber": "",
     "totalAmountUsd": 90,
@@ -5177,6 +5176,134 @@
         "specifications": "اسود",
         "quantity": 100,
         "priceUsd": 0.9,
+        "priceSyp": 0
+      }
+    ],
+    "notes": "",
+    "id": "1789757853315"
+  },
+  {
+    "id": "1789757853316",
+    "customerName": "السيد محمد نحاس المحترم",
+    "phone": "0962637157",
+    "residence": "حلب-التلل",
+    "date": "2026-12-29",
+    "checkNumber": "000867",
+    "bookNumber": "2",
+    "exchangeRate": 142,
+    "type": "شراء",
+    "paymentStatus": "مدفوع",
+    "returnForCheckId": "",
+    "returnForCheckNumber": "",
+    "totalAmountUsd": 162.5,
+    "totalAmountSyp": 0,
+    "items": [
+      {
+        "productType": "أكياس خساره اسود",
+        "specifications": "25",
+        "quantity": 20,
+        "priceUsd": 1.5,
+        "priceSyp": 0
+      },
+      {
+        "productType": "أكياس خساره اسود",
+        "specifications": "40",
+        "quantity": 20,
+        "priceUsd": 1.5,
+        "priceSyp": 0
+      },
+      {
+        "productType": "أكياس خساره أبيض",
+        "specifications": "40",
+        "quantity": 20,
+        "priceUsd": 1.5,
+        "priceSyp": 0
+      },
+      {
+        "productType": "أكياس خساره أبيض",
+        "specifications": "30",
+        "quantity": 20,
+        "priceUsd": 1.5,
+        "priceSyp": 0
+      },
+      {
+        "productType": "اكياس شفاف بشاره",
+        "specifications": "قياس كيلو",
+        "quantity": 25,
+        "priceUsd": 1.7,
+        "priceSyp": 0
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "1789757853317",
+    "customerName": "السيد عمرو عساف المحترم",
+    "phone": "0950018677",
+    "residence": "حلب- باب الفرج",
+    "date": "2026-12-29",
+    "checkNumber": "003896",
+    "bookNumber": "4",
+    "exchangeRate": 142,
+    "type": "بيع",
+    "paymentStatus": "غير مقبوض",
+    "returnForCheckId": "",
+    "returnForCheckNumber": "",
+    "totalAmountUsd": 180,
+    "totalAmountSyp": 0,
+    "items": [
+      {
+        "productType": "أكياس خساره اسود",
+        "specifications": "25",
+        "quantity": 25,
+        "priceUsd": 1.8,
+        "priceSyp": 0
+      },
+      {
+        "productType": "أكياس خساره اسود",
+        "specifications": "40",
+        "quantity": 25,
+        "priceUsd": 1.8,
+        "priceSyp": 0
+      },
+      {
+        "productType": "أكياس خساره أبيض",
+        "specifications": "30",
+        "quantity": 25,
+        "priceUsd": 1.8,
+        "priceSyp": 0
+      },
+      {
+        "productType": "أكياس خساره أبيض",
+        "specifications": "40",
+        "quantity": 25,
+        "priceUsd": 1.8,
+        "priceSyp": 0
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "1789757853318",
+    "customerName": "السيد عمرو عساف المحترم",
+    "phone": "0950018677",
+    "residence": "حلب- باب الفرج",
+    "date": "2026-12-28",
+    "checkNumber": "003897",
+    "bookNumber": "4",
+    "exchangeRate": 142,
+    "type": "بيع",
+    "paymentStatus": "غير مقبوض",
+    "returnForCheckId": "",
+    "returnForCheckNumber": "",
+    "totalAmountUsd": 45,
+    "totalAmountSyp": 0,
+    "items": [
+      {
+        "productType": "اكياس شفاف بشائر",
+        "specifications": "قياس كيلو",
+        "quantity": 25,
+        "priceUsd": 1.8,
         "priceSyp": 0
       }
     ],
