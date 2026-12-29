@@ -6312,7 +6312,30 @@
     "linkedCheckId": "1789757853315"
   }
 ],
-"debts":[],
+"debts":[
+  {
+    "id": "check-debt-1789757853317",
+    "personName": "السيد عمرو عساف المحترم",
+    "date": "2026-12-29",
+    "checkNumber": "003896",
+    "debtType": "customer",
+    "amountUsd": 180,
+    "amountSyp": 0,
+    "linkedCheckId": "1789757853317",
+    "source": "check"
+  },
+  {
+    "id": "check-debt-1789757853318",
+    "personName": "السيد عمرو عساف المحترم",
+    "date": "2026-12-28",
+    "checkNumber": "003897",
+    "debtType": "customer",
+    "amountUsd": 45,
+    "amountSyp": 0,
+    "linkedCheckId": "1789757853318",
+    "source": "check"
+  }
+],
 "capital": [
   {
     "id": "1",
