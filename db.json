@@ -6307,7 +6307,7 @@
     "customerName": "السيد عمر عساف المحترم",
     "date": "2026-12-28",
     "transactionType": "بيع",
-    "paymentStatus": "غير مقبوض",
+    "paymentStatus": "مقبوض",
     "notes": "مرتبطة بالكشف رقم #003895"
   },
   {
@@ -6324,18 +6324,16 @@
     "customerName": "السيد عمرو عساف المحترم",
     "date": "2026-12-29",
     "transactionType": "بيع",
-    "paymentStatus": "غير مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003896",
-    "linkedCheckId": "1789757853317"
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003896"
   },
   {
     "id": "check-1789757853318",
     "customerName": "السيد عمرو عساف المحترم",
     "date": "2026-12-28",
     "transactionType": "بيع",
-    "paymentStatus": "غير مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003897",
-    "linkedCheckId": "1789757853318"
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003897"
   },
   {
     "id": "check-1789757853313",
@@ -6362,6 +6360,22 @@
     "paymentStatus": "مدفوع",
     "notes": "مرتبطة بالكشف رقم #000865",
     "linkedCheckId": "1789757853315"
+  },
+  {
+    "id": "1798630396421",
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-12-30",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000869"
+  },
+  {
+    "id": "1798630426041",
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-12-30",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003899"
   }
 ],
 "debts":[
