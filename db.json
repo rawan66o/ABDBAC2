@@ -5237,7 +5237,6 @@
     "notes": ""
   },
   {
-    "id": "1789757853317",
     "customerName": "السيد عمرو عساف المحترم",
     "phone": "0950018677",
     "residence": "حلب- باب الفرج",
@@ -5246,7 +5245,7 @@
     "bookNumber": "4",
     "exchangeRate": 142,
     "type": "بيع",
-    "paymentStatus": "غير مقبوض",
+    "paymentStatus": "مقبوض",
     "returnForCheckId": "",
     "returnForCheckNumber": "",
     "totalAmountUsd": 180,
@@ -5281,7 +5280,8 @@
         "priceSyp": 0
       }
     ],
-    "notes": ""
+    "notes": "",
+    "id": "1789757853317"
   },
   {
     "customerName": "السيد عمرو عساف المحترم",
