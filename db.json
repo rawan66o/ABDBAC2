@@ -5360,6 +5360,58 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "id": "1789757853321",
+    "customerName": "السيد انور غزال المحترم",
+    "phone": "0993814701",
+    "residence": "حلب-السريان القديمه",
+    "date": "2026-12-30",
+    "checkNumber": "003900",
+    "bookNumber": "4",
+    "exchangeRate": 142,
+    "type": "بيع",
+    "paymentStatus": "مقبوض",
+    "returnForCheckId": "",
+    "returnForCheckNumber": "",
+    "totalAmountUsd": 0,
+    "totalAmountSyp": 1300,
+    "items": [
+      {
+        "productType": "كاسات شاي",
+        "specifications": "كرتون",
+        "quantity": 10,
+        "priceUsd": 0,
+        "priceSyp": 130
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "1789757853322",
+    "customerName": "السيد محمد نحاس المحترم",
+    "phone": "0962637157",
+    "residence": "حلب-التلل",
+    "date": "2026-12-30",
+    "checkNumber": "000870",
+    "bookNumber": "2",
+    "exchangeRate": 142,
+    "type": "شراء",
+    "paymentStatus": "مدفوع",
+    "returnForCheckId": "",
+    "returnForCheckNumber": "",
+    "totalAmountUsd": 0,
+    "totalAmountSyp": 1000,
+    "items": [
+      {
+        "productType": "كاسات شاي",
+        "specifications": "كرتون",
+        "quantity": 10,
+        "priceUsd": 0,
+        "priceSyp": 100
+      }
+    ],
+    "notes": ""
   }
 ],
 "daily":[
@@ -6376,6 +6428,26 @@
     "transactionType": "بيع",
     "paymentStatus": "مقبوض",
     "notes": "مرتبطة بالكشف رقم #003899"
+  },
+  {
+    "id": "check-1789757853321",
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-12-30",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف #003900 | دفتر 4 | $0.00 | 1,300 ل.س",
+    "sourceCheckId": "1789757853321",
+    "sourceCheckNumber": "003900"
+  },
+  {
+    "id": "check-1789757853322",
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-12-30",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "كشف #000870 | دفتر 2 | $0.00 | 1,000 ل.س",
+    "sourceCheckId": "1789757853322",
+    "sourceCheckNumber": "000870"
   }
 ],
 "debts":[
