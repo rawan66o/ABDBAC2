@@ -640,1042 +640,7 @@
 ],
   "$schema": "./node_modules/json-server/schema.json",
 "checks":[],
-"daily":[
-  {
-    "id": "1",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-09-19",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "تم تسليم البضاعة للزبون \nأكياس قمامة غنى 25 كيلو من  دفتر رقم 3\nكشف رقم 002034\n25$"
-  },
-  {
-    "id": "2",
-    "customerName": "السيد حسام ناصر المحترم",
-    "date": "2026-09-19",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "لم يتم دفع سعر البضاعه بعد\nاكياس قمامه غنى 25كيلو من دفتر رقم 1\nكشف رقم 008665\n23.75$"
-  },
-  {
-    "id": "1789928477651",
-    "customerName": "السيدعمرو عساف المحترم",
-    "date": "2026-09-20",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "اكياس شيال اسود 20كيلو من دفتر رقم 3 كشف رقم \n002035\n37$"
-  },
-  {
-    "id": "1789928800409",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-09-20",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "اكياس شيال اسود خساره نمره 30 من دفتر رقم 1\nكشف رقم008666\n30$"
-  },
-  {
-    "id": "1789997647378",
-    "customerName": "السيدعمرو عساف المحترم",
-    "date": "2026-09-21",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف رقم 002036دفتر رقم 3\nاكياس شيال اسود نوع اول زمزم 45 \n20كغ 37$\nمعالق حليبي 25كغ \n5000ل.س.ج\n73.5$"
-  },
-  {
-    "id": "1789997788645",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-09-21",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "رقم الكشف 008667 دفتر رقم 1\nأكياس شيال اسود نوع اول 45كغ\n35$\nمعالق حليبي 25كغ \n31.75$\n\n66.75$"
-  },
-  {
-    "id": "1790167141858",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-09-23",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "اكياس شيال ابيض 15كيلو 1.85$\nعلب موالح بلاستيك 28 ل.س.ج\n27.75$\n1400ل.س.ج\nكشف رقم 002036\nدفتر رقم 3"
-  },
-  {
-    "id": "1790167223594",
-    "customerName": "السيد ابو امين المحترم",
-    "date": "2026-09-23",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "اكياس قمامه غنى 25كيلو \n1.1$\n27.5$\nكشف رقم 002037\nدفتر رقم 3"
-  },
-  {
-    "id": "1790167306195",
-    "customerName": "السيد حسام ناصر المحترم",
-    "date": "2026-09-23",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "اكياس قمامه غنى 25كيلو \n0.950$\n23.75$\nكشف رقم 008668\nدفتر رقم 1"
-  },
-  {
-    "id": "1790167479467",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-09-23",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "كشف رقم 008669دفتر رقم 1\nاكياس خساره ابيض 10كغ\nاكياس ابيض اول 5كغ \nعلب موالح بلاستيك 1=50علبه\n1.45$\n1.7.$\n25ل.س .ج\n23$\n1250ل.س.ج"
-  },
-  {
-    "id": "1790174830746",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-09-23",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "كشف رقم 008670دفتر رقم 1\nكاسات شاي د3\nكاسات شاي د3"
-  },
-  {
-    "id": "1790174935295",
-    "customerName": "السيد جورج كيفو مخزن فرح المحترم",
-    "date": "2026-09-23",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف رقم 002038دفتر رقم 3\nكاسات شاي د3 \nكاسات اندومي د3"
-  },
-  {
-    "id": "1790362094563",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-09-24",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "كشف رقم 008671\n43$ اكياس شفاف\n2400ل.س.ج"
-  },
-  {
-    "id": "1790362153118",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-09-24",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف رقم 002039 دفتر رقم 3 \nاكياس شفاف 9كغ \nفلين وسك د10"
-  },
-  {
-    "id": "1790362217823",
-    "customerName": "السيد ابو امين المحترم",
-    "date": "2026-09-24",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف رقم 002040دفتر رقم 3 \nاكاس شفاف مشكل  \n20.35$"
-  },
-  {
-    "id": "1790628170731",
-    "customerName": "السيد محمد نحاس",
-    "date": "2026-09-28",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "كشف رقم 008672دفتر 1"
-  },
-  {
-    "id": "1790628199753",
-    "customerName": "السيد سامر زاكري المحترم",
-    "date": "2026-09-28",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "كشف رقم 008673دفتر رقم 1"
-  },
-  {
-    "id": "1790674789671",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-09-29",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف رقم 002044 رقم الدفتر 3"
-  },
-  {
-    "id": "1790845486005",
-    "customerName": "السيد عمر عساف المحترم",
-    "date": "2026-09-30",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف رقم 002044 دفتر رقم 3 \n133.75$"
-  },
-  {
-    "id": "1790845548222",
-    "customerName": "السيد سامر زاكري المحترم",
-    "date": "2026-09-30",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "كشف رقم 008674دفتر رقم 1\n77.5$"
-  },
-  {
-    "id": "1790845608108",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-09-30",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "كشف رقم 008675دفتر رقم 1\n30$"
-  },
-  {
-    "id": "1791314870318",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-10-06",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف رقم 002046 دفتر رقم 3 \n25$"
-  },
-  {
-    "id": "1791314922554",
-    "customerName": "السيد ابراهيم غزال المحترم",
-    "date": "2026-10-06",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف رقم 002047 دفتر رقم 3 \n12.30$"
-  },
-  {
-    "id": "1791314974880",
-    "customerName": "السيد عمر عساف المحترم",
-    "date": "2026-10-06",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف رقم 002048دفتر رقم 3 \n129$"
-  },
-  {
-    "id": "1791315030728",
-    "customerName": "السيد عمر عساف المحترم",
-    "date": "2026-10-06",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف رقم 002049دفتر رقم 3 \n37$"
-  },
-  {
-    "id": "1791315086656",
-    "customerName": "السيد محمد قطان المحترم",
-    "date": "2026-10-06",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "كشف رقم 008676دفتر رقم 1\n71.25$"
-  },
-  {
-    "id": "1791315131055",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-10-06",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "كشف رقم 008677دفتر رقم 1\n90$\n1300ل.س.ج"
-  },
-  {
-    "id": "1791374486563",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-10-07",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف رقم 002049 دفتر رقم 3\n19$"
-  },
-  {
-    "id": "1791374558177",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-10-07",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "كشف رقم 008678 دفتر رقم 1\n17.5$"
-  },
-  {
-    "id": "1791452399948",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-10-08",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف رقم 00205دفتر رقم 3 \n29$"
-  },
-  {
-    "id": "1791452444883",
-    "customerName": "السيد بكري حياني المحترم",
-    "date": "2026-10-08",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "كشف رقم 008679 دفتر رقم 1\n22$"
-  },
-  {
-    "id": "1791708103719",
-    "customerName": "السيد ماجد لاوند المحترم",
-    "date": "2026-10-10",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف رقم 003851دفتر رقم 4\n27.5$"
-  },
-  {
-    "id": "1791708150037",
-    "customerName": "السيد ابو امين المحترم",
-    "date": "2026-10-10",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف رقم 003852دفتر رقم 4\n27.5$"
-  },
-  {
-    "id": "1791708194480",
-    "customerName": "السيد محمد ملك سايس المحترم",
-    "date": "2026-10-10",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف رقم 003853دفتر رقم 4\n9.25$"
-  },
-  {
-    "id": "1791708242539",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-10-10",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف رقم 003854دفتر رقم 4\n19$"
-  },
-  {
-    "id": "1791708305147",
-    "customerName": "السيد ابو امين المحترم",
-    "date": "2026-10-11",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف رقم 003855دفتر رقم 4\n14$"
-  },
-  {
-    "id": "check-1789757853236",
-    "customerName": "السيد محمد ملك سايس المحترم",
-    "date": "2026-10-10",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003853",
-    "linkedCheckId": "1789757853236"
-  },
-  {
-    "id": "check-1789757853234",
-    "customerName": "السيد ابو امين المحترم",
-    "date": "2026-10-11",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003855",
-    "linkedCheckId": "1789757853234"
-  },
-  {
-    "id": "check-1789757853239",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-10-12",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003856"
-  },
-  {
-    "id": "check-1789757853240",
-    "customerName": "السيد سامر زاكري المحترم",
-    "date": "2026-10-12",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008682",
-    "linkedCheckId": "1789757853240"
-  },
-  {
-    "id": "check-1789757853241",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-10-13",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008683",
-    "linkedCheckId": "1789757853241"
-  },
-  {
-    "id": "check-1789757853242",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-10-14",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003857",
-    "linkedCheckId": "1789757853242"
-  },
-  {
-    "id": "check-1789757853243",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-10-15",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003859",
-    "linkedCheckId": "1789757853243"
-  },
-  {
-    "id": "check-1789757853244",
-    "customerName": "السيد عمرو عساف المحترم",
-    "date": "2026-10-15",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003858"
-  },
-  {
-    "id": "check-1789757853245",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-10-15",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008685",
-    "linkedCheckId": "1789757853245"
-  },
-  {
-    "id": "check-1789757853246",
-    "customerName": "السيد حسام ناصر المحترم",
-    "date": "2026-10-15",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008684",
-    "linkedCheckId": "1789757853246"
-  },
-  {
-    "id": "check-1789757853247",
-    "customerName": "السيد عمرو عساف المحترم",
-    "date": "2026-10-17",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003860",
-    "linkedCheckId": "1789757853247"
-  },
-  {
-    "id": "check-1789757853248",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-10-17",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008686",
-    "linkedCheckId": "1789757853248"
-  },
-  {
-    "id": "check-1789757853249",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-10-18",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003861",
-    "linkedCheckId": "1789757853249"
-  },
-  {
-    "id": "check-1789757853250",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-10-18",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008687",
-    "linkedCheckId": "1789757853250"
-  },
-  {
-    "id": "check-1789757853251",
-    "customerName": "السيد حسام ناصر المحترم",
-    "date": "2026-10-18",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008688",
-    "linkedCheckId": "1789757853251"
-  },
-  {
-    "id": "check-1789757853252",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-10-20",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008689"
-  },
-  {
-    "id": "check-1789757853253",
-    "customerName": "السيد عمرو عساف المحترم",
-    "date": "2026-10-20",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003862"
-  },
-  {
-    "id": "check-1789757853254",
-    "customerName": "السيد انو علامو المحترم",
-    "date": "2026-10-20",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003863",
-    "linkedCheckId": "1789757853254"
-  },
-  {
-    "id": "check-1789757853217",
-    "customerName": "السيد عمرو عساف المحترم",
-    "date": "2026-09-28",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #002041",
-    "linkedCheckId": "1789757853217"
-  },
-  {
-    "id": "check-1789757853255",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-10-24",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008690",
-    "linkedCheckId": "1789757853255"
-  },
-  {
-    "id": "check-1789757853256",
-    "customerName": "السيد عمرو عساف المحترم",
-    "date": "2026-10-24",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003864",
-    "linkedCheckId": "1789757853256"
-  },
-  {
-    "id": "check-1789757853257",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-10-27",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008691",
-    "linkedCheckId": "1789757853257"
-  },
-  {
-    "id": "check-1789757853258",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-10-27",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003866",
-    "linkedCheckId": "1789757853258"
-  },
-  {
-    "id": "check-1789757853259",
-    "customerName": "السيد جورج كيفو المحترم",
-    "date": "2026-10-27",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003865",
-    "linkedCheckId": "1789757853259"
-  },
-  {
-    "id": "check-1789757853260",
-    "customerName": "السيد ماجد لاوند المحترم",
-    "date": "2026-10-29",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003868",
-    "linkedCheckId": "1789757853260"
-  },
-  {
-    "id": "check-1789757853261",
-    "customerName": "السيد ابو امين المحترم",
-    "date": "2026-10-29",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003867",
-    "linkedCheckId": "1789757853261"
-  },
-  {
-    "id": "check-1789757853262",
-    "customerName": "السيد حسام ناصر المحترم",
-    "date": "2026-10-29",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008692"
-  },
-  {
-    "id": "check-1789757853263",
-    "customerName": "السيد عمرو عساف المحترم",
-    "date": "2026-11-01",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003871"
-  },
-  {
-    "id": "check-1789757853264",
-    "customerName": "السيد عمرو عساف المحترم",
-    "date": "2026-10-31",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003869",
-    "linkedCheckId": "1789757853264"
-  },
-  {
-    "id": "check-1789757853265",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-11-01",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008694",
-    "linkedCheckId": "1789757853265"
-  },
-  {
-    "id": "check-1789757853266",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-10-31",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008693",
-    "linkedCheckId": "1789757853266"
-  },
-  {
-    "id": "check-1789757853267",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-11-01",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003870",
-    "linkedCheckId": "1789757853267"
-  },
-  {
-    "id": "check-1789757853268",
-    "customerName": "السيد حسام ناصر المحترم",
-    "date": "2026-11-01",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008695"
-  },
-  {
-    "id": "check-1789757853269",
-    "customerName": "السيد سامر زاكري المحترم",
-    "date": "2026-11-03",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008696",
-    "linkedCheckId": "1789757853269"
-  },
-  {
-    "id": "check-1789757853270",
-    "customerName": "السيد عمرو عساف المحترم",
-    "date": "2026-11-03",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003872",
-    "linkedCheckId": "1789757853270"
-  },
-  {
-    "id": "check-1789757853271",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-11-07",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008697",
-    "linkedCheckId": "1789757853271"
-  },
-  {
-    "id": "check-1789757853272",
-    "customerName": "السيد عمرو عساف المحترم",
-    "date": "2026-11-07",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003873",
-    "linkedCheckId": "1789757853272"
-  },
-  {
-    "id": "check-1789757853273",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-11-09",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003874",
-    "linkedCheckId": "1789757853273"
-  },
-  {
-    "id": "check-1789757853274",
-    "customerName": "السيد حسام ناصر المحترم",
-    "date": "2026-11-10",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008698",
-    "linkedCheckId": "1789757853274"
-  },
-  {
-    "id": "check-1789757853275",
-    "customerName": "السيد حسام ناصر المحترم",
-    "date": "2026-11-10",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008698",
-    "linkedCheckId": "1789757853275"
-  },
-  {
-    "id": "check-1789757853276",
-    "customerName": "السيد بكري حياني المحترم",
-    "date": "2026-11-14",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008699",
-    "linkedCheckId": "1789757853276"
-  },
-  {
-    "id": "check-1789757853277",
-    "customerName": "السيد عمرو عساف المحترم",
-    "date": "2026-11-14",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003875"
-  },
-  {
-    "id": "check-1789757853278",
-    "customerName": "السيد حسام ناصر المحترم",
-    "date": "2026-11-21",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #008700"
-  },
-  {
-    "id": "check-1789757853279",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-11-21",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003878"
-  },
-  {
-    "id": "check-1789757853280",
-    "customerName": "السيد جورج كيفو المحترم",
-    "date": "2026-11-21",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003876",
-    "linkedCheckId": "1789757853280"
-  },
-  {
-    "id": "check-1789757853281",
-    "customerName": "السيد براهيم غزال المحترم",
-    "date": "2026-11-21",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003877",
-    "linkedCheckId": "1789757853281"
-  },
-  {
-    "id": "check-1789757853282",
-    "customerName": "السيد براهيم غزال المحترم",
-    "date": "2026-11-21",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003877",
-    "linkedCheckId": "1789757853282"
-  },
-  {
-    "id": "check-1789757853283",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-11-22",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #000852",
-    "linkedCheckId": "1789757853283"
-  },
-  {
-    "id": "check-1789757853284",
-    "customerName": "السيد محمد قطان المحترم",
-    "date": "2026-11-22",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #000851",
-    "linkedCheckId": "1789757853284"
-  },
-  {
-    "id": "check-1789757853286",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-11-22",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003879",
-    "linkedCheckId": "1789757853286"
-  },
-  {
-    "id": "check-1789757853287",
-    "customerName": "السيد عمرو عساف المحترم",
-    "date": "2026-11-22",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003880",
-    "linkedCheckId": "1789757853287"
-  },
-  {
-    "id": "check-1789757853288",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-11-23",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003881",
-    "linkedCheckId": "1789757853288"
-  },
-  {
-    "id": "check-1789757853289",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-11-23",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #000853",
-    "linkedCheckId": "1789757853289"
-  },
-  {
-    "id": "check-1789757853294",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-12-09",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003886",
-    "linkedCheckId": "1789757853294"
-  },
-  {
-    "id": "check-1789757853295",
-    "customerName": "السيد عمرو عساف المحترم",
-    "date": "2026-12-04",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003884",
-    "linkedCheckId": "1789757853295"
-  },
-  {
-    "id": "check-1789757853296",
-    "customerName": "السيد براهيم غزال المحترم",
-    "date": "2026-12-09",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003887",
-    "linkedCheckId": "1789757853296"
-  },
-  {
-    "id": "check-1789757853297",
-    "customerName": "السيد محمد ملك سايس المحترم",
-    "date": "2026-12-05",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003885",
-    "linkedCheckId": "1789757853297"
-  },
-  {
-    "id": "check-1789757853298",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-12-05",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #000857",
-    "linkedCheckId": "1789757853298"
-  },
-  {
-    "id": "check-1789757853299",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-12-04",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #000856",
-    "linkedCheckId": "1789757853299"
-  },
-  {
-    "id": "check-1789757853300",
-    "customerName": "السيد حسام ناصر المحترم",
-    "date": "2026-12-09",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #000859"
-  },
-  {
-    "id": "check-1789757853301",
-    "customerName": "السيد محمد قطان المحترم",
-    "date": "2026-12-09",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #000858",
-    "linkedCheckId": "1789757853301"
-  },
-  {
-    "id": "check-1789757853292",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-11-25",
-    "transactionType": "بيع",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #003882",
-    "linkedCheckId": "1789757853292"
-  },
-  {
-    "id": "check-1789757853302",
-    "customerName": "السيد ماجد لاوند المحترم",
-    "date": "2026-12-09",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003889"
-  },
-  {
-    "id": "check-1789757853303",
-    "customerName": "السيد ابو امين المحترم",
-    "date": "2026-12-09",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003888",
-    "linkedCheckId": "1789757853303"
-  },
-  {
-    "id": "check-1789757853304",
-    "customerName": "السيد حسام ناصر المحترم",
-    "date": "2026-12-09",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #000860",
-    "linkedCheckId": "1789757853304"
-  },
-  {
-    "id": "check-1789757853305",
-    "customerName": "السيد عمرو عساف المحترم",
-    "date": "2026-12-13",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003890",
-    "linkedCheckId": "1789757853305"
-  },
-  {
-    "id": "check-1789757853306",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-12-13",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #000861",
-    "linkedCheckId": "1789757853306"
-  },
-  {
-    "id": "check-1789757853307",
-    "customerName": "السيد جورج كيفو المحترم",
-    "date": "2026-12-19",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003891",
-    "linkedCheckId": "1789757853307"
-  },
-  {
-    "id": "check-1789757853308",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-12-19",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #000862",
-    "linkedCheckId": "1789757853308"
-  },
-  {
-    "id": "check-1789757853309",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-12-21",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003892",
-    "linkedCheckId": "1789757853309"
-  },
-  {
-    "id": "check-1789757853310",
-    "customerName": "السيد بكري حياني المحترم",
-    "date": "2026-12-21",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #000863",
-    "linkedCheckId": "1789757853310"
-  },
-  {
-    "id": "1798461253652",
-    "customerName": "السيد حسام ناصر المحترم",
-    "date": "2026-12-28",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم#000865"
-  },
-  {
-    "id": "1798461312635",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-12-28",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #000866"
-  },
-  {
-    "id": "1798461350273",
-    "customerName": "السيد ابو امين المحترم",
-    "date": "2026-12-28",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003894"
-  },
-  {
-    "id": "1798461387424",
-    "customerName": "السيد عمر عساف المحترم",
-    "date": "2026-12-28",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003895"
-  },
-  {
-    "id": "check-1789757853316",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-12-29",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #000867",
-    "linkedCheckId": "1789757853316"
-  },
-  {
-    "id": "check-1789757853317",
-    "customerName": "السيد عمرو عساف المحترم",
-    "date": "2026-12-29",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003896"
-  },
-  {
-    "id": "check-1789757853318",
-    "customerName": "السيد عمرو عساف المحترم",
-    "date": "2026-12-28",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003897"
-  },
-  {
-    "id": "check-1789757853313",
-    "customerName": "السيد عمرو عساف المحترم",
-    "date": "2026-12-28",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003895"
-  },
-  {
-    "id": "check-1789757853314",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-12-28",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #000866",
-    "linkedCheckId": "1789757853314"
-  },
-  {
-    "id": "check-1789757853315",
-    "customerName": "السيد حسام ناصر المحترم",
-    "date": "2026-12-28",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #000865",
-    "linkedCheckId": "1789757853315"
-  },
-  {
-    "id": "1798630396421",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-12-30",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "مرتبطة بالكشف رقم #000869"
-  },
-  {
-    "id": "1798630426041",
-    "customerName": "السيد عمرو عساف المحترم",
-    "date": "2026-12-30",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "مرتبطة بالكشف رقم #003899"
-  },
-  {
-    "id": "check-1789757853321",
-    "customerName": "السيد انور غزال المحترم",
-    "date": "2026-12-30",
-    "transactionType": "بيع",
-    "paymentStatus": "مقبوض",
-    "notes": "كشف #003900 | دفتر 4 | $0.00 | 1,300 ل.س",
-    "sourceCheckId": "1789757853321",
-    "sourceCheckNumber": "003900"
-  },
-  {
-    "id": "check-1789757853322",
-    "customerName": "السيد محمد نحاس المحترم",
-    "date": "2026-12-30",
-    "transactionType": "شراء",
-    "paymentStatus": "مدفوع",
-    "notes": "كشف #000870 | دفتر 2 | $0.00 | 1,000 ل.س",
-    "sourceCheckId": "1789757853322",
-    "sourceCheckNumber": "000870"
-  }
-],
+"daily":[],
 "debts":[
 
 ],
@@ -6999,5 +5964,1403 @@
     "archivedYear": 2026
   }
 ],
-"archivedDaily": []
+"archivedDaily":[
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-12-30",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000869",
+    "id": "arch_1798630396421_1798809416369_tab0",
+    "originalId": "1798630396421",
+    "archivedAt": "2027-01-01T13:16:56.369Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-12-30",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003899",
+    "id": "arch_1798630426041_1798809416973_i196",
+    "originalId": "1798630426041",
+    "archivedAt": "2027-01-01T13:16:56.973Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-12-30",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف #003900 | دفتر 4 | $0.00 | 1,300 ل.س",
+    "sourceCheckId": "1789757853321",
+    "sourceCheckNumber": "003900",
+    "id": "arch_check-1789757853321_1798809417227_brya",
+    "originalId": "check-1789757853321",
+    "archivedAt": "2027-01-01T13:16:57.227Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-12-30",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "كشف #000870 | دفتر 2 | $0.00 | 1,000 ل.س",
+    "sourceCheckId": "1789757853322",
+    "sourceCheckNumber": "000870",
+    "id": "arch_check-1789757853322_1798809417477_9v3q",
+    "originalId": "check-1789757853322",
+    "archivedAt": "2027-01-01T13:16:57.477Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-12-29",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000867",
+    "linkedCheckId": "1789757853316",
+    "id": "arch_check-1789757853316_1798809417734_vb85",
+    "originalId": "check-1789757853316",
+    "archivedAt": "2027-01-01T13:16:57.734Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-12-29",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003896",
+    "id": "arch_check-1789757853317_1798809418009_yqqs",
+    "originalId": "check-1789757853317",
+    "archivedAt": "2027-01-01T13:16:58.009Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد حسام ناصر المحترم",
+    "date": "2026-12-28",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم#000865",
+    "id": "arch_1798461253652_1798809418286_hxbp",
+    "originalId": "1798461253652",
+    "archivedAt": "2027-01-01T13:16:58.286Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-12-28",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000866",
+    "id": "arch_1798461312635_1798809418548_iobd",
+    "originalId": "1798461312635",
+    "archivedAt": "2027-01-01T13:16:58.548Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد ابو امين المحترم",
+    "date": "2026-12-28",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003894",
+    "id": "arch_1798461350273_1798809418810_h28r",
+    "originalId": "1798461350273",
+    "archivedAt": "2027-01-01T13:16:58.810Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمر عساف المحترم",
+    "date": "2026-12-28",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003895",
+    "id": "arch_1798461387424_1798809419497_kt62",
+    "originalId": "1798461387424",
+    "archivedAt": "2027-01-01T13:16:59.497Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-12-28",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003897",
+    "id": "arch_check-1789757853318_1798809419809_92xi",
+    "originalId": "check-1789757853318",
+    "archivedAt": "2027-01-01T13:16:59.809Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-12-28",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003895",
+    "id": "arch_check-1789757853313_1798809420067_8ejr",
+    "originalId": "check-1789757853313",
+    "archivedAt": "2027-01-01T13:17:00.067Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-12-28",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000866",
+    "linkedCheckId": "1789757853314",
+    "id": "arch_check-1789757853314_1798809420310_07a4",
+    "originalId": "check-1789757853314",
+    "archivedAt": "2027-01-01T13:17:00.310Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد حسام ناصر المحترم",
+    "date": "2026-12-28",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000865",
+    "linkedCheckId": "1789757853315",
+    "id": "arch_check-1789757853315_1798809420601_63up",
+    "originalId": "check-1789757853315",
+    "archivedAt": "2027-01-01T13:17:00.601Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-12-21",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003892",
+    "linkedCheckId": "1789757853309",
+    "id": "arch_check-1789757853309_1798809420917_z9ph",
+    "originalId": "check-1789757853309",
+    "archivedAt": "2027-01-01T13:17:00.917Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد بكري حياني المحترم",
+    "date": "2026-12-21",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000863",
+    "linkedCheckId": "1789757853310",
+    "id": "arch_check-1789757853310_1798809421240_wxkm",
+    "originalId": "check-1789757853310",
+    "archivedAt": "2027-01-01T13:17:01.240Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد جورج كيفو المحترم",
+    "date": "2026-12-19",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003891",
+    "linkedCheckId": "1789757853307",
+    "id": "arch_check-1789757853307_1798809421488_xpr1",
+    "originalId": "check-1789757853307",
+    "archivedAt": "2027-01-01T13:17:01.488Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-12-19",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000862",
+    "linkedCheckId": "1789757853308",
+    "id": "arch_check-1789757853308_1798809421731_ulcr",
+    "originalId": "check-1789757853308",
+    "archivedAt": "2027-01-01T13:17:01.731Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-12-13",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003890",
+    "linkedCheckId": "1789757853305",
+    "id": "arch_check-1789757853305_1798809422395_ubwf",
+    "originalId": "check-1789757853305",
+    "archivedAt": "2027-01-01T13:17:02.395Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-12-13",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000861",
+    "linkedCheckId": "1789757853306",
+    "id": "arch_check-1789757853306_1798809422686_rw1f",
+    "originalId": "check-1789757853306",
+    "archivedAt": "2027-01-01T13:17:02.686Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-12-09",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003886",
+    "linkedCheckId": "1789757853294",
+    "id": "arch_check-1789757853294_1798809422998_qupf",
+    "originalId": "check-1789757853294",
+    "archivedAt": "2027-01-01T13:17:02.998Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد براهيم غزال المحترم",
+    "date": "2026-12-09",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003887",
+    "linkedCheckId": "1789757853296",
+    "id": "arch_check-1789757853296_1798809423318_olz2",
+    "originalId": "check-1789757853296",
+    "archivedAt": "2027-01-01T13:17:03.318Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد حسام ناصر المحترم",
+    "date": "2026-12-09",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000859",
+    "id": "arch_check-1789757853300_1798809423584_69vt",
+    "originalId": "check-1789757853300",
+    "archivedAt": "2027-01-01T13:17:03.585Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد قطان المحترم",
+    "date": "2026-12-09",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000858",
+    "linkedCheckId": "1789757853301",
+    "id": "arch_check-1789757853301_1798809423852_3uip",
+    "originalId": "check-1789757853301",
+    "archivedAt": "2027-01-01T13:17:03.852Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد ماجد لاوند المحترم",
+    "date": "2026-12-09",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003889",
+    "id": "arch_check-1789757853302_1798809424096_4ym3",
+    "originalId": "check-1789757853302",
+    "archivedAt": "2027-01-01T13:17:04.096Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد ابو امين المحترم",
+    "date": "2026-12-09",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003888",
+    "linkedCheckId": "1789757853303",
+    "id": "arch_check-1789757853303_1798809424364_5ioo",
+    "originalId": "check-1789757853303",
+    "archivedAt": "2027-01-01T13:17:04.364Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد حسام ناصر المحترم",
+    "date": "2026-12-09",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000860",
+    "linkedCheckId": "1789757853304",
+    "id": "arch_check-1789757853304_1798809424610_azum",
+    "originalId": "check-1789757853304",
+    "archivedAt": "2027-01-01T13:17:04.610Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد ملك سايس المحترم",
+    "date": "2026-12-05",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003885",
+    "linkedCheckId": "1789757853297",
+    "id": "arch_check-1789757853297_1798809424866_1d54",
+    "originalId": "check-1789757853297",
+    "archivedAt": "2027-01-01T13:17:04.866Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-12-05",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000857",
+    "linkedCheckId": "1789757853298",
+    "id": "arch_check-1789757853298_1798809425112_gbng",
+    "originalId": "check-1789757853298",
+    "archivedAt": "2027-01-01T13:17:05.112Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-12-04",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003884",
+    "linkedCheckId": "1789757853295",
+    "id": "arch_check-1789757853295_1798809425361_4ykw",
+    "originalId": "check-1789757853295",
+    "archivedAt": "2027-01-01T13:17:05.361Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-12-04",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000856",
+    "linkedCheckId": "1789757853299",
+    "id": "arch_check-1789757853299_1798809426034_ulqz",
+    "originalId": "check-1789757853299",
+    "archivedAt": "2027-01-01T13:17:06.034Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-11-25",
+    "transactionType": "بيع",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #003882",
+    "linkedCheckId": "1789757853292",
+    "id": "arch_check-1789757853292_1798809426431_p8yj",
+    "originalId": "check-1789757853292",
+    "archivedAt": "2027-01-01T13:17:06.431Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-11-23",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003881",
+    "linkedCheckId": "1789757853288",
+    "id": "arch_check-1789757853288_1798809426714_cpvk",
+    "originalId": "check-1789757853288",
+    "archivedAt": "2027-01-01T13:17:06.714Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-11-23",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000853",
+    "linkedCheckId": "1789757853289",
+    "id": "arch_check-1789757853289_1798809426961_z4fp",
+    "originalId": "check-1789757853289",
+    "archivedAt": "2027-01-01T13:17:06.961Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-11-22",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000852",
+    "linkedCheckId": "1789757853283",
+    "id": "arch_check-1789757853283_1798809427207_qqjg",
+    "originalId": "check-1789757853283",
+    "archivedAt": "2027-01-01T13:17:07.207Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد قطان المحترم",
+    "date": "2026-11-22",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #000851",
+    "linkedCheckId": "1789757853284",
+    "id": "arch_check-1789757853284_1798809427692_wu9b",
+    "originalId": "check-1789757853284",
+    "archivedAt": "2027-01-01T13:17:07.692Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-11-22",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003879",
+    "linkedCheckId": "1789757853286",
+    "id": "arch_check-1789757853286_1798809428008_jz6u",
+    "originalId": "check-1789757853286",
+    "archivedAt": "2027-01-01T13:17:08.008Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-11-22",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003880",
+    "linkedCheckId": "1789757853287",
+    "id": "arch_check-1789757853287_1798809428269_b5vb",
+    "originalId": "check-1789757853287",
+    "archivedAt": "2027-01-01T13:17:08.269Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد حسام ناصر المحترم",
+    "date": "2026-11-21",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008700",
+    "id": "arch_check-1789757853278_1798809428533_0iaj",
+    "originalId": "check-1789757853278",
+    "archivedAt": "2027-01-01T13:17:08.533Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-11-21",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003878",
+    "id": "arch_check-1789757853279_1798809428776_4wug",
+    "originalId": "check-1789757853279",
+    "archivedAt": "2027-01-01T13:17:08.776Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد جورج كيفو المحترم",
+    "date": "2026-11-21",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003876",
+    "linkedCheckId": "1789757853280",
+    "id": "arch_check-1789757853280_1798809429019_jsit",
+    "originalId": "check-1789757853280",
+    "archivedAt": "2027-01-01T13:17:09.019Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد براهيم غزال المحترم",
+    "date": "2026-11-21",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003877",
+    "linkedCheckId": "1789757853281",
+    "id": "arch_check-1789757853281_1798809429265_um0l",
+    "originalId": "check-1789757853281",
+    "archivedAt": "2027-01-01T13:17:09.265Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد براهيم غزال المحترم",
+    "date": "2026-11-21",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003877",
+    "linkedCheckId": "1789757853282",
+    "id": "arch_check-1789757853282_1798809429516_xm9v",
+    "originalId": "check-1789757853282",
+    "archivedAt": "2027-01-01T13:17:09.516Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد بكري حياني المحترم",
+    "date": "2026-11-14",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008699",
+    "linkedCheckId": "1789757853276",
+    "id": "arch_check-1789757853276_1798809429760_8azk",
+    "originalId": "check-1789757853276",
+    "archivedAt": "2027-01-01T13:17:09.760Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-11-14",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003875",
+    "id": "arch_check-1789757853277_1798809430019_baw3",
+    "originalId": "check-1789757853277",
+    "archivedAt": "2027-01-01T13:17:10.019Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد حسام ناصر المحترم",
+    "date": "2026-11-10",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008698",
+    "linkedCheckId": "1789757853274",
+    "id": "arch_check-1789757853274_1798809430286_71oc",
+    "originalId": "check-1789757853274",
+    "archivedAt": "2027-01-01T13:17:10.286Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد حسام ناصر المحترم",
+    "date": "2026-11-10",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008698",
+    "linkedCheckId": "1789757853275",
+    "id": "arch_check-1789757853275_1798809430532_d4pn",
+    "originalId": "check-1789757853275",
+    "archivedAt": "2027-01-01T13:17:10.532Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-11-09",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003874",
+    "linkedCheckId": "1789757853273",
+    "id": "arch_check-1789757853273_1798809430832_qhor",
+    "originalId": "check-1789757853273",
+    "archivedAt": "2027-01-01T13:17:10.832Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-11-07",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008697",
+    "linkedCheckId": "1789757853271",
+    "id": "arch_check-1789757853271_1798809431079_zu4f",
+    "originalId": "check-1789757853271",
+    "archivedAt": "2027-01-01T13:17:11.079Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-11-07",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003873",
+    "linkedCheckId": "1789757853272",
+    "id": "arch_check-1789757853272_1798809431323_2et2",
+    "originalId": "check-1789757853272",
+    "archivedAt": "2027-01-01T13:17:11.323Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد سامر زاكري المحترم",
+    "date": "2026-11-03",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008696",
+    "linkedCheckId": "1789757853269",
+    "id": "arch_check-1789757853269_1798809431571_j3xa",
+    "originalId": "check-1789757853269",
+    "archivedAt": "2027-01-01T13:17:11.571Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-11-03",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003872",
+    "linkedCheckId": "1789757853270",
+    "id": "arch_check-1789757853270_1798809431853_zohs",
+    "originalId": "check-1789757853270",
+    "archivedAt": "2027-01-01T13:17:11.853Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-11-01",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003871",
+    "id": "arch_check-1789757853263_1798809432141_rmr5",
+    "originalId": "check-1789757853263",
+    "archivedAt": "2027-01-01T13:17:12.141Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-11-01",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008694",
+    "linkedCheckId": "1789757853265",
+    "id": "arch_check-1789757853265_1798809432404_tyqr",
+    "originalId": "check-1789757853265",
+    "archivedAt": "2027-01-01T13:17:12.404Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-11-01",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003870",
+    "linkedCheckId": "1789757853267",
+    "id": "arch_check-1789757853267_1798809432678_wj7z",
+    "originalId": "check-1789757853267",
+    "archivedAt": "2027-01-01T13:17:12.678Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد حسام ناصر المحترم",
+    "date": "2026-11-01",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008695",
+    "id": "arch_check-1789757853268_1798809433211_dg8w",
+    "originalId": "check-1789757853268",
+    "archivedAt": "2027-01-01T13:17:13.211Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-10-31",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003869",
+    "linkedCheckId": "1789757853264",
+    "id": "arch_check-1789757853264_1798809433692_7axu",
+    "originalId": "check-1789757853264",
+    "archivedAt": "2027-01-01T13:17:13.692Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-10-31",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008693",
+    "linkedCheckId": "1789757853266",
+    "id": "arch_check-1789757853266_1798809433943_sjmy",
+    "originalId": "check-1789757853266",
+    "archivedAt": "2027-01-01T13:17:13.943Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد ماجد لاوند المحترم",
+    "date": "2026-10-29",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003868",
+    "linkedCheckId": "1789757853260",
+    "id": "arch_check-1789757853260_1798809434193_cbn2",
+    "originalId": "check-1789757853260",
+    "archivedAt": "2027-01-01T13:17:14.193Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد ابو امين المحترم",
+    "date": "2026-10-29",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003867",
+    "linkedCheckId": "1789757853261",
+    "id": "arch_check-1789757853261_1798809434451_bt2p",
+    "originalId": "check-1789757853261",
+    "archivedAt": "2027-01-01T13:17:14.451Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد حسام ناصر المحترم",
+    "date": "2026-10-29",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008692",
+    "id": "arch_check-1789757853262_1798809434699_iecj",
+    "originalId": "check-1789757853262",
+    "archivedAt": "2027-01-01T13:17:14.699Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-10-27",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008691",
+    "linkedCheckId": "1789757853257",
+    "id": "arch_check-1789757853257_1798809434956_jmzl",
+    "originalId": "check-1789757853257",
+    "archivedAt": "2027-01-01T13:17:14.956Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-10-27",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003866",
+    "linkedCheckId": "1789757853258",
+    "id": "arch_check-1789757853258_1798809435197_0osh",
+    "originalId": "check-1789757853258",
+    "archivedAt": "2027-01-01T13:17:15.197Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد جورج كيفو المحترم",
+    "date": "2026-10-27",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003865",
+    "linkedCheckId": "1789757853259",
+    "id": "arch_check-1789757853259_1798809435558_ap29",
+    "originalId": "check-1789757853259",
+    "archivedAt": "2027-01-01T13:17:15.558Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-10-24",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008690",
+    "linkedCheckId": "1789757853255",
+    "id": "arch_check-1789757853255_1798809435831_qf0n",
+    "originalId": "check-1789757853255",
+    "archivedAt": "2027-01-01T13:17:15.831Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-10-24",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003864",
+    "linkedCheckId": "1789757853256",
+    "id": "arch_check-1789757853256_1798809436080_xaw0",
+    "originalId": "check-1789757853256",
+    "archivedAt": "2027-01-01T13:17:16.080Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-10-20",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008689",
+    "id": "arch_check-1789757853252_1798809436331_4g36",
+    "originalId": "check-1789757853252",
+    "archivedAt": "2027-01-01T13:17:16.331Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-10-20",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003862",
+    "id": "arch_check-1789757853253_1798809436577_nyua",
+    "originalId": "check-1789757853253",
+    "archivedAt": "2027-01-01T13:17:16.577Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انو علامو المحترم",
+    "date": "2026-10-20",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003863",
+    "linkedCheckId": "1789757853254",
+    "id": "arch_check-1789757853254_1798809436887_f9r8",
+    "originalId": "check-1789757853254",
+    "archivedAt": "2027-01-01T13:17:16.887Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-10-18",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003861",
+    "linkedCheckId": "1789757853249",
+    "id": "arch_check-1789757853249_1798809437194_w0j3",
+    "originalId": "check-1789757853249",
+    "archivedAt": "2027-01-01T13:17:17.194Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-10-18",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008687",
+    "linkedCheckId": "1789757853250",
+    "id": "arch_check-1789757853250_1798809437442_f5sw",
+    "originalId": "check-1789757853250",
+    "archivedAt": "2027-01-01T13:17:17.442Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد حسام ناصر المحترم",
+    "date": "2026-10-18",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008688",
+    "linkedCheckId": "1789757853251",
+    "id": "arch_check-1789757853251_1798809437699_trpg",
+    "originalId": "check-1789757853251",
+    "archivedAt": "2027-01-01T13:17:17.699Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-10-17",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003860",
+    "linkedCheckId": "1789757853247",
+    "id": "arch_check-1789757853247_1798809437954_hik8",
+    "originalId": "check-1789757853247",
+    "archivedAt": "2027-01-01T13:17:17.954Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-10-17",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008686",
+    "linkedCheckId": "1789757853248",
+    "id": "arch_check-1789757853248_1798809438484_uspu",
+    "originalId": "check-1789757853248",
+    "archivedAt": "2027-01-01T13:17:18.484Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-10-15",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003859",
+    "linkedCheckId": "1789757853243",
+    "id": "arch_check-1789757853243_1798809438956_zp1k",
+    "originalId": "check-1789757853243",
+    "archivedAt": "2027-01-01T13:17:18.956Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-10-15",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003858",
+    "id": "arch_check-1789757853244_1798809439309_ch19",
+    "originalId": "check-1789757853244",
+    "archivedAt": "2027-01-01T13:17:19.309Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-10-15",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008685",
+    "linkedCheckId": "1789757853245",
+    "id": "arch_check-1789757853245_1798809439759_he10",
+    "originalId": "check-1789757853245",
+    "archivedAt": "2027-01-01T13:17:19.759Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد حسام ناصر المحترم",
+    "date": "2026-10-15",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008684",
+    "linkedCheckId": "1789757853246",
+    "id": "arch_check-1789757853246_1798809440301_lcme",
+    "originalId": "check-1789757853246",
+    "archivedAt": "2027-01-01T13:17:20.301Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-10-14",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003857",
+    "linkedCheckId": "1789757853242",
+    "id": "arch_check-1789757853242_1798809440558_4ped",
+    "originalId": "check-1789757853242",
+    "archivedAt": "2027-01-01T13:17:20.558Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-10-13",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008683",
+    "linkedCheckId": "1789757853241",
+    "id": "arch_check-1789757853241_1798809440814_rnya",
+    "originalId": "check-1789757853241",
+    "archivedAt": "2027-01-01T13:17:20.814Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-10-12",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003856",
+    "id": "arch_check-1789757853239_1798809441116_6j6a",
+    "originalId": "check-1789757853239",
+    "archivedAt": "2027-01-01T13:17:21.116Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد سامر زاكري المحترم",
+    "date": "2026-10-12",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "مرتبطة بالكشف رقم #008682",
+    "linkedCheckId": "1789757853240",
+    "id": "arch_check-1789757853240_1798809441523_x1bo",
+    "originalId": "check-1789757853240",
+    "archivedAt": "2027-01-01T13:17:21.523Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد ابو امين المحترم",
+    "date": "2026-10-11",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف رقم 003855دفتر رقم 4\n14$",
+    "id": "arch_1791708305147_1798809441809_h9i1",
+    "originalId": "1791708305147",
+    "archivedAt": "2027-01-01T13:17:21.809Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد ابو امين المحترم",
+    "date": "2026-10-11",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003855",
+    "linkedCheckId": "1789757853234",
+    "id": "arch_check-1789757853234_1798809442144_87kr",
+    "originalId": "check-1789757853234",
+    "archivedAt": "2027-01-01T13:17:22.144Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد ماجد لاوند المحترم",
+    "date": "2026-10-10",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف رقم 003851دفتر رقم 4\n27.5$",
+    "id": "arch_1791708103719_1798809442476_8sgm",
+    "originalId": "1791708103719",
+    "archivedAt": "2027-01-01T13:17:22.476Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد ابو امين المحترم",
+    "date": "2026-10-10",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف رقم 003852دفتر رقم 4\n27.5$",
+    "id": "arch_1791708150037_1798809442801_7mu8",
+    "originalId": "1791708150037",
+    "archivedAt": "2027-01-01T13:17:22.801Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد ملك سايس المحترم",
+    "date": "2026-10-10",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف رقم 003853دفتر رقم 4\n9.25$",
+    "id": "arch_1791708194480_1798809443053_ja1l",
+    "originalId": "1791708194480",
+    "archivedAt": "2027-01-01T13:17:23.053Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-10-10",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف رقم 003854دفتر رقم 4\n19$",
+    "id": "arch_1791708242539_1798809443318_bdjx",
+    "originalId": "1791708242539",
+    "archivedAt": "2027-01-01T13:17:23.318Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد ملك سايس المحترم",
+    "date": "2026-10-10",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #003853",
+    "linkedCheckId": "1789757853236",
+    "id": "arch_check-1789757853236_1798809443841_c1ey",
+    "originalId": "check-1789757853236",
+    "archivedAt": "2027-01-01T13:17:23.841Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-10-08",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف رقم 00205دفتر رقم 3 \n29$",
+    "id": "arch_1791452399948_1798809444175_xvx6",
+    "originalId": "1791452399948",
+    "archivedAt": "2027-01-01T13:17:24.175Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد بكري حياني المحترم",
+    "date": "2026-10-08",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "كشف رقم 008679 دفتر رقم 1\n22$",
+    "id": "arch_1791452444883_1798809444455_7dnw",
+    "originalId": "1791452444883",
+    "archivedAt": "2027-01-01T13:17:24.455Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-10-07",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف رقم 002049 دفتر رقم 3\n19$",
+    "id": "arch_1791374486563_1798809444731_eqtx",
+    "originalId": "1791374486563",
+    "archivedAt": "2027-01-01T13:17:24.731Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-10-07",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "كشف رقم 008678 دفتر رقم 1\n17.5$",
+    "id": "arch_1791374558177_1798809444994_f0ds",
+    "originalId": "1791374558177",
+    "archivedAt": "2027-01-01T13:17:24.994Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-10-06",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف رقم 002046 دفتر رقم 3 \n25$",
+    "id": "arch_1791314870318_1798809445268_vdy2",
+    "originalId": "1791314870318",
+    "archivedAt": "2027-01-01T13:17:25.268Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد ابراهيم غزال المحترم",
+    "date": "2026-10-06",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف رقم 002047 دفتر رقم 3 \n12.30$",
+    "id": "arch_1791314922554_1798809445551_vnsn",
+    "originalId": "1791314922554",
+    "archivedAt": "2027-01-01T13:17:25.551Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمر عساف المحترم",
+    "date": "2026-10-06",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف رقم 002048دفتر رقم 3 \n129$",
+    "id": "arch_1791314974880_1798809445855_6l2g",
+    "originalId": "1791314974880",
+    "archivedAt": "2027-01-01T13:17:25.855Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمر عساف المحترم",
+    "date": "2026-10-06",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف رقم 002049دفتر رقم 3 \n37$",
+    "id": "arch_1791315030728_1798809446107_dtwx",
+    "originalId": "1791315030728",
+    "archivedAt": "2027-01-01T13:17:26.107Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد قطان المحترم",
+    "date": "2026-10-06",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "كشف رقم 008676دفتر رقم 1\n71.25$",
+    "id": "arch_1791315086656_1798809446378_bg9v",
+    "originalId": "1791315086656",
+    "archivedAt": "2027-01-01T13:17:26.378Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-10-06",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "كشف رقم 008677دفتر رقم 1\n90$\n1300ل.س.ج",
+    "id": "arch_1791315131055_1798809446649_kf1p",
+    "originalId": "1791315131055",
+    "archivedAt": "2027-01-01T13:17:26.649Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمر عساف المحترم",
+    "date": "2026-09-30",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف رقم 002044 دفتر رقم 3 \n133.75$",
+    "id": "arch_1790845486005_1798809446940_of7h",
+    "originalId": "1790845486005",
+    "archivedAt": "2027-01-01T13:17:26.940Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد سامر زاكري المحترم",
+    "date": "2026-09-30",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "كشف رقم 008674دفتر رقم 1\n77.5$",
+    "id": "arch_1790845548222_1798809447211_vr4d",
+    "originalId": "1790845548222",
+    "archivedAt": "2027-01-01T13:17:27.211Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-09-30",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "كشف رقم 008675دفتر رقم 1\n30$",
+    "id": "arch_1790845608108_1798809447468_96p7",
+    "originalId": "1790845608108",
+    "archivedAt": "2027-01-01T13:17:27.468Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-09-29",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف رقم 002044 رقم الدفتر 3",
+    "id": "arch_1790674789671_1798809447709_4o93",
+    "originalId": "1790674789671",
+    "archivedAt": "2027-01-01T13:17:27.709Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس",
+    "date": "2026-09-28",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "كشف رقم 008672دفتر 1",
+    "id": "arch_1790628170731_1798809447949_mzj9",
+    "originalId": "1790628170731",
+    "archivedAt": "2027-01-01T13:17:27.950Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد سامر زاكري المحترم",
+    "date": "2026-09-28",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "كشف رقم 008673دفتر رقم 1",
+    "id": "arch_1790628199753_1798809448259_l5rp",
+    "originalId": "1790628199753",
+    "archivedAt": "2027-01-01T13:17:28.259Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد عمرو عساف المحترم",
+    "date": "2026-09-28",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "مرتبطة بالكشف رقم #002041",
+    "linkedCheckId": "1789757853217",
+    "id": "arch_check-1789757853217_1798809448505_7dx2",
+    "originalId": "check-1789757853217",
+    "archivedAt": "2027-01-01T13:17:28.505Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-09-24",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "كشف رقم 008671\n43$ اكياس شفاف\n2400ل.س.ج",
+    "id": "arch_1790362094563_1798809448777_yme3",
+    "originalId": "1790362094563",
+    "archivedAt": "2027-01-01T13:17:28.777Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-09-24",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف رقم 002039 دفتر رقم 3 \nاكياس شفاف 9كغ \nفلين وسك د10",
+    "id": "arch_1790362153118_1798809449341_v4v9",
+    "originalId": "1790362153118",
+    "archivedAt": "2027-01-01T13:17:29.341Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد ابو امين المحترم",
+    "date": "2026-09-24",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف رقم 002040دفتر رقم 3 \nاكاس شفاف مشكل  \n20.35$",
+    "id": "arch_1790362217823_1798809449797_lnmk",
+    "originalId": "1790362217823",
+    "archivedAt": "2027-01-01T13:17:29.797Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-09-23",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "اكياس شيال ابيض 15كيلو 1.85$\nعلب موالح بلاستيك 28 ل.س.ج\n27.75$\n1400ل.س.ج\nكشف رقم 002036\nدفتر رقم 3",
+    "id": "arch_1790167141858_1798809450048_iyq7",
+    "originalId": "1790167141858",
+    "archivedAt": "2027-01-01T13:17:30.048Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد ابو امين المحترم",
+    "date": "2026-09-23",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "اكياس قمامه غنى 25كيلو \n1.1$\n27.5$\nكشف رقم 002037\nدفتر رقم 3",
+    "id": "arch_1790167223594_1798809450415_nl9x",
+    "originalId": "1790167223594",
+    "archivedAt": "2027-01-01T13:17:30.415Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد حسام ناصر المحترم",
+    "date": "2026-09-23",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "اكياس قمامه غنى 25كيلو \n0.950$\n23.75$\nكشف رقم 008668\nدفتر رقم 1",
+    "id": "arch_1790167306195_1798809450693_n2ki",
+    "originalId": "1790167306195",
+    "archivedAt": "2027-01-01T13:17:30.693Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-09-23",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "كشف رقم 008669دفتر رقم 1\nاكياس خساره ابيض 10كغ\nاكياس ابيض اول 5كغ \nعلب موالح بلاستيك 1=50علبه\n1.45$\n1.7.$\n25ل.س .ج\n23$\n1250ل.س.ج",
+    "id": "arch_1790167479467_1798809450979_04m9",
+    "originalId": "1790167479467",
+    "archivedAt": "2027-01-01T13:17:30.979Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-09-23",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "كشف رقم 008670دفتر رقم 1\nكاسات شاي د3\nكاسات شاي د3",
+    "id": "arch_1790174830746_1798809451262_feq6",
+    "originalId": "1790174830746",
+    "archivedAt": "2027-01-01T13:17:31.262Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد جورج كيفو مخزن فرح المحترم",
+    "date": "2026-09-23",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف رقم 002038دفتر رقم 3\nكاسات شاي د3 \nكاسات اندومي د3",
+    "id": "arch_1790174935295_1798809451544_e5lk",
+    "originalId": "1790174935295",
+    "archivedAt": "2027-01-01T13:17:31.544Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيدعمرو عساف المحترم",
+    "date": "2026-09-21",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "كشف رقم 002036دفتر رقم 3\nاكياس شيال اسود نوع اول زمزم 45 \n20كغ 37$\nمعالق حليبي 25كغ \n5000ل.س.ج\n73.5$",
+    "id": "arch_1789997647378_1798809451835_d6n7",
+    "originalId": "1789997647378",
+    "archivedAt": "2027-01-01T13:17:31.835Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-09-21",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "رقم الكشف 008667 دفتر رقم 1\nأكياس شيال اسود نوع اول 45كغ\n35$\nمعالق حليبي 25كغ \n31.75$\n\n66.75$",
+    "id": "arch_1789997788645_1798809452077_zguz",
+    "originalId": "1789997788645",
+    "archivedAt": "2027-01-01T13:17:32.077Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيدعمرو عساف المحترم",
+    "date": "2026-09-20",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "اكياس شيال اسود 20كيلو من دفتر رقم 3 كشف رقم \n002035\n37$",
+    "id": "arch_1789928477651_1798809452341_wlg2",
+    "originalId": "1789928477651",
+    "archivedAt": "2027-01-01T13:17:32.341Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد محمد نحاس المحترم",
+    "date": "2026-09-20",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "اكياس شيال اسود خساره نمره 30 من دفتر رقم 1\nكشف رقم008666\n30$",
+    "id": "arch_1789928800409_1798809452596_2w4w",
+    "originalId": "1789928800409",
+    "archivedAt": "2027-01-01T13:17:32.596Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد انور غزال المحترم",
+    "date": "2026-09-19",
+    "transactionType": "بيع",
+    "paymentStatus": "مقبوض",
+    "notes": "تم تسليم البضاعة للزبون \nأكياس قمامة غنى 25 كيلو من  دفتر رقم 3\nكشف رقم 002034\n25$",
+    "id": "arch_1_1798809452841_dryv",
+    "originalId": "1",
+    "archivedAt": "2027-01-01T13:17:32.841Z",
+    "archivedBatchId": "batch_1798809416368"
+  },
+  {
+    "customerName": "السيد حسام ناصر المحترم",
+    "date": "2026-09-19",
+    "transactionType": "شراء",
+    "paymentStatus": "مدفوع",
+    "notes": "لم يتم دفع سعر البضاعه بعد\nاكياس قمامه غنى 25كيلو من دفتر رقم 1\nكشف رقم 008665\n23.75$",
+    "id": "arch_2_1798809453086_94gx",
+    "originalId": "2",
+    "archivedAt": "2027-01-01T13:17:33.086Z",
+    "archivedBatchId": "batch_1798809416368"
+  }
+]
 }
